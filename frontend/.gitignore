@@ -1,0 +1,8 @@
+# Vite
+dist/
+.vite/
+
+# Local env (VITE_* vars — see .env.example)
+.env
+.env.local
+.env.*.local

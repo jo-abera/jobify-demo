@@ -1,0 +1,8 @@
+# Local SQLite database (see prisma/schema.prisma — use db push locally)
+prisma/*.db
+prisma/*.db-journal
+prisma/*.db-wal
+prisma/*.db-shm
+
+# Prisma generated client is restored via `npx prisma generate`
+# (node_modules/@prisma/client is covered by root node_modules/)
